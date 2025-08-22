@@ -24,8 +24,7 @@ A secure and interactive tournament management application built in C#, designed
 - Custom logic for login, calculator, and scoring modules
 
 📦 Installation
-- Clone the repository:
-- git clone https://github.com/your-username/tournament-login-system.git
+- Clone the repository
 - Open the solution in Visual Studio
 - Build and run the project
 
